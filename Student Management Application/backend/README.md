@@ -104,7 +104,7 @@ backend/
 3. **Create `.env` file** in the backend directory:
    ```env
    PORT=4000
-   MONGO_DB=mongodb+srv://your-username:your-password@cluster0.xxxxx.mongodb.net/studentmanagement?retryWrites=true&w=majority&appName=Cluster0
+   MONGO_DB=mongodb+srv://your-username:<PASSWORD>@cluster0.xxxxx.mongodb.net/studentmanagement?retryWrites=true&w=majority&appName=Cluster0
    JWT_SECRET=your-super-secret-jwt-key
    CLIENT_URL=http://localhost:3000
    ```

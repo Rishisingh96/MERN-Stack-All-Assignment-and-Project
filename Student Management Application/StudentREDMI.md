@@ -1413,7 +1413,7 @@ module.exports = app;
 
 ```env
 PORT=4000
-MONGO_URI=mongodb+srv://rishicoding9838:Rishi9838@cluster0.oesnqz0.mongodb.net/studentmanagement?retryWrites=true&w=majority&appName=Cluster0
+MONGO_URI=mongodb+srv://rishicoding9838:<PASSWORD>@cluster0.oesnqz0.mongodb.net/studentmanagement?retryWrites=true&w=majority&appName=Cluster0
 JWT_SECRET=mySuperSecretKey123
 ```
 
